@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Split Wise</string>
+
+    <!-- Auth Screen -->
+    <string name="welcome">Welcome</string>
+    <string name="name_label">Name</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Password</string>
+    <string name="login_button">Login</string>
+    <string name="signup_button">Sign up</string>
+    <string name="google_signin_button">Continue with Google</string>
+    <string name="invalid_email">Invalid email</string>
+    <string name="password_too_short">Password must be at least 6 characters</string>
+
+    <!-- Groups Screen -->
+    <string name="groups_title">Groups</string>
+    <string name="new_group_label">New group</string>
+    <string name="create_button">Create</string>
+    <string name="invite_button">Invite</string>
+    <string name="leave_button">Leave</string>
+    <string name="send_button">Send</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="email_to_invite_label">Email to invite</string>
+    <string name="members_count">Members: %d</string>
+    <string name="no_groups_message">No groups yet. Create one to get started!</string>
+
+    <!-- Expenses Screen -->
+    <string name="expenses_title">Expenses</string>
+    <string name="add_button">Add</string>
+    <string name="edit_button">Edit</string>
+    <string name="delete_button">Delete</string>
+    <string name="add_expense_title">Add Expense</string>
+    <string name="edit_expense_title">Edit Expense</string>
+    <string name="amount_label">Amount</string>
+    <string name="description_label">Description</string>
+    <string name="split_type_label">Split Type</string>
+    <string name="date_label">Date: %s</string>
+    <string name="change_date_button">Change Date</string>
+    <string name="payer_id_label">Payer ID</string>
+    <string name="payer_id_hint">Enter user ID who paid</string>
+    <string name="participants_count">Participants: %d</string>
+    <string name="save_button">Save</string>
+    <string name="no_expenses_message">No expenses yet. Add your first expense!</string>
+    <string name="amount_error">Amount must be greater than 0</string>
+    <string name="invalid_amount">Invalid amount</string>
+
+    <!-- Balance Screen -->
+    <string name="balances_title">Balances</string>
+    <string name="owes_format">Owes %s | Owed %s</string>
+    <string name="no_balances_message">No balances to show. Add expenses to see who owes what.</string>
+
+    <!-- Settlement Screen -->
+    <string name="settle_payment_title">Settle payment</string>
+    <string name="from_user_id_label">From user id</string>
+    <string name="to_user_id_label">To user id</string>
+    <string name="mark_settled_button">Mark settled</string>
+    <string name="settlement_format">%s -> %s: %s</string>
+
+    <!-- Common -->
+    <string name="error_missing_payer_group">Missing payer or group</string>
+    <string name="loading">Loading…</string>
+
+    <!-- Accessibility -->
+    <string name="content_desc_create_group">Create new group</string>
+    <string name="content_desc_invite_member">Invite member to %s</string>
+    <string name="content_desc_leave_group">Leave %s</string>
+</resources>

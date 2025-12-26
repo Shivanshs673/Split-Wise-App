@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "34989093076",
+    "project_id": "splitwise-be402",
+    "storage_bucket": "splitwise-be402.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:34989093076:android:2ca76fb0f8cbf73603cb41",
+        "android_client_info": {
+          "package_name": "com.example.splitwise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDw6pvionqjiigurn0uFXbXhAETX03S-do"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
