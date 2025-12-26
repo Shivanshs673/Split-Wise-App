@@ -4,9 +4,11 @@
 /.idea/caches
 /.idea/libraries
 /.idea/modules.xml
+app/google-services.json
 /.idea/workspace.xml
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
+/gradle.properties
 .DS_Store
 /build
 /captures
